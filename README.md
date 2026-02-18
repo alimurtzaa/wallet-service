@@ -74,7 +74,7 @@ This wallet service manages virtual credits (Gold Coins, Diamonds, Loyalty Point
 ### 1. Clone and Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/alimurtzaa/wallet-service.git
 cd wallet-service
 ```
 
